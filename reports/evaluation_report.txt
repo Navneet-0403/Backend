@@ -1,0 +1,17 @@
+======================================================================
+PROJECT EVALUATION REPORT
+======================================================================
+
+Generated : 2026-08-01 15:43:03.883459
+
+Total Questions : 2
+Grounded Answers : 2
+Hallucinated Answers : 0
+Information Not Found : 0
+
+Grounded Rate : 100.00%
+Hallucination Rate : 0.00%
+
+Average Retrieval Score : 0.55
+Average Grounding Score : 85.00%
+Average Response Time : 3.95 sec

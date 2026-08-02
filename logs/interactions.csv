@@ -1,0 +1,17 @@
+timestamp,question,retrieval_score,grounding_score,confidence,hallucination,response_time_sec
+2026-07-27 09:12:04,Does my policy cover water damage from a burst pipe?,0.88,86,High,False,2.1
+2026-07-27 11:45:22,What is the claim filing deadline after an accident?,0.74,79,High,False,1.9
+2026-07-27 14:03:51,Is pre-existing condition treatment covered under this plan?,0.52,44,Low,True,3.4
+2026-07-28 08:20:10,Does my policy cover water damage from a burst pipe?,0.91,90,High,False,2.0
+2026-07-28 16:55:37,What is the claim filing deadline after an accident?,0.68,61,Medium,False,2.7
+2026-07-29 10:11:02,Is pre-existing condition treatment covered under this plan?,0.59,52,Low,True,3.1
+2026-07-30 13:44:19,Does my policy cover water damage from a burst pipe?,0.83,81,High,False,2.2
+2026-07-31 09:30:55,What is the claim filing deadline after an accident?,0.77,74,Medium,False,2.4
+2026-08-02 14:14:15,What are the damages covered?,"Based on multiple retrieved policies, the damages covered are:
+
+* Accidental damages under the own damage cover (subject to admissibility and a maximum of two accidental claims per policy year).
+* Property damage due to unauthorized control over the vehicle system (up to the sum insured specified in the policy schedule, processed as per section II of the Motor insurance policy).
+* Trees and plants located within the boundary of the insured home (or for which the insured is responsible) that are damaged due to any insured peril covered under Section 1 (Fire and Allied Perils) and/or Section 2 (Burglary, Housebreaking and Other Perils).
+* Accidental damage to the property of any person other than You and/or Your Family due to Insured Perils (subject to the Sum Insured).
+* Damage to property/items for which the insured and/or family are responsible whilst contained in the insured home or at place(s) of stay of the insured’s children by any cause other than those excluded (covering the cost of dismantling and re-erection for repairs, ordinary freight to and from the repair shop, custom duties and other dues, and cost of repairs and replacement).
+* Damages resulting from an Act of Terrorism.",0.612,MEDIUM,SUPPORTED,GROUNDED,85,MEDIUM,NONE,The answer is completely supported by the retrieved insurance documents.,4.29,"motor-private-car-policy-wordings.pdf, all_in_one_home_protector.pdf, home_protect_policy_prospectus_d6c1f2afff.pdf"

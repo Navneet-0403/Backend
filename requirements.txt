@@ -1,11 +1,5 @@
-langchain
-langchain-community
-langchain-google-genai
+streamlit>=1.38
+pandas>=2.0
 
-chromadb
-pymupdf
-streamlit
-python-dotenv
-pandas
-numpy
-tqdm
+# Also required because backend_interface.py imports the real backend directly.
+# Simplest: pip install -r requirements.txt -r ../backend/requirements.txt
